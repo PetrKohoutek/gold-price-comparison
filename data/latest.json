@@ -7,12 +7,12 @@
     "spread_percent": 7.56
   },
   "golden_gate": {
-    "sale_czk": 92093,
-    "buyback_czk": 82773,
-    "spread_czk": 9320,
+    "sale_czk": 92014,
+    "buyback_czk": 82699,
+    "spread_czk": 9315,
     "spread_percent": 10.12
   },
   "corrected": false,
-  "actual_time": "14:14",
-  "captured_at": "2026-12-18T14:14:51+01:00"
+  "actual_time": "15:14",
+  "captured_at": "2026-12-18T15:14:46+01:00"
 }
