@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "ibis": {
     "sale_czk": 92404,
     "buyback_czk": 85328,
@@ -7,12 +7,12 @@
     "spread_percent": 7.66
   },
   "golden_gate": {
-    "sale_czk": 91084,
-    "buyback_czk": 81824,
-    "spread_czk": 9260,
-    "spread_percent": 10.17
+    "sale_czk": 91278,
+    "buyback_czk": 82007,
+    "spread_czk": 9271,
+    "spread_percent": 10.16
   },
   "corrected": false,
-  "actual_time": "20:46",
-  "captured_at": "2026-12-23T20:46:02+01:00"
+  "actual_time": "08:14",
+  "captured_at": "2026-12-24T08:14:48+01:00"
 }
