@@ -13,9 +13,9 @@
       "spread_czk": 9271,
       "spread_percent": 10.16
     },
-    "corrected": false,
+    "corrected": true,
     "scheduled_time": "18:20",
-    "actual_time": "19:24"
+    "actual_time": "22:59"
   },
   {
     "date": "2026-12-23",
