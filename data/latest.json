@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "ibis": {
     "sale_czk": 93128,
     "buyback_czk": 86032,
@@ -13,6 +13,6 @@
     "spread_percent": 10.16
   },
   "corrected": false,
-  "actual_time": "20:45",
-  "captured_at": "2026-12-24T20:45:22+01:00"
+  "actual_time": "08:14",
+  "captured_at": "2026-12-25T08:14:49+01:00"
 }
